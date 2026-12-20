@@ -1,0 +1,293 @@
+{
+  "A01": {
+    "verdict": "PASS",
+    "product_code": "P1",
+    "product_name": "Red Vine Face Serum",
+    "detected_name": "Red Vine Face Serum",
+    "findings": []
+  },
+  "A02": {
+    "verdict": "FAIL",
+    "product_code": "P2",
+    "product_name": "Rosemary Hair Growth Oil",
+    "detected_name": "Rosemary Hair Growth Oil",
+    "findings": [
+      {
+        "rule": "1.3",
+        "error_type": "MRP_MISMATCH",
+        "severity": "FAIL",
+        "detail": "Rule 1.3: MRP is printed as Rs 499 but the product master says Rs 449.",
+        "panel": "back",
+        "bbox": [
+          667,
+          330,
+          881,
+          352
+        ]
+      }
+    ]
+  },
+  "A02_v2": {
+    "verdict": "PASS",
+    "product_code": "P2",
+    "product_name": "Rosemary Hair Growth Oil",
+    "detected_name": "Rosemary Hair Growth Oil",
+    "findings": []
+  },
+  "A03": {
+    "verdict": "FAIL",
+    "product_code": "P3",
+    "product_name": "10% Niacinamide Face Serum",
+    "detected_name": "1o% Niacinamide Face Serum",
+    "findings": [
+      {
+        "rule": "1.2",
+        "error_type": "NET_QTY_MISSING",
+        "severity": "FAIL",
+        "detail": "Rule 1.2: No net quantity (number plus unit) appears on the front or back panel.",
+        "panel": "back",
+        "bbox": null
+      }
+    ]
+  },
+  "A04": {
+    "verdict": "FAIL",
+    "product_code": "P7",
+    "product_name": "Rosemary Anti Hair Fall Shampoo",
+    "detected_name": "Rosemary Anti Hair Fall Shampoo",
+    "findings": [
+      {
+        "rule": "3.2",
+        "error_type": "CLAIM_MEDICAL_WORD",
+        "severity": "FAIL",
+        "detail": "Rule 3.2: Claim 'Cures hair fall in 2 weeks' uses medical/therapeutic wording (Cures), which is never allowed. It is also not an approved claim.",
+        "panel": "front",
+        "bbox": [
+          71,
+          475,
+          282,
+          492
+        ]
+      },
+      {
+        "rule": "3.3",
+        "error_type": "CLAIM_ABSOLUTE_WORD",
+        "severity": "FAIL",
+        "detail": "Rule 3.3: Claim '100% guaranteed results' uses absolute/guarantee wording (100%, guaranteed), which is never allowed. It is also not an approved claim.",
+        "panel": "front",
+        "bbox": [
+          70,
+          502,
+          281,
+          524
+        ]
+      }
+    ]
+  },
+  "A05": {
+    "verdict": "FAIL",
+    "product_code": "P8",
+    "product_name": "Vitamin C Day Cream",
+    "detected_name": "Vitamin C Day Cream",
+    "findings": [
+      {
+        "rule": "1.11",
+        "error_type": "INGREDIENT_MISSING",
+        "severity": "FAIL",
+        "detail": "Rule 1.11: Ingredient 'Ascorbyl Glucoside' from the product master is missing from the ingredient list.",
+        "panel": "back",
+        "bbox": [
+          655,
+          166,
+          1076,
+          185
+        ]
+      }
+    ]
+  },
+  "A06": {
+    "verdict": "FAIL",
+    "product_code": "P4",
+    "product_name": "Matte Sunscreen SPF 50",
+    "detected_name": "Matte Sunscreen SPF 50",
+    "findings": [
+      {
+        "rule": "1.5",
+        "error_type": "BATCH_NO_MISSING",
+        "severity": "FAIL",
+        "detail": "Rule 1.5: No 'Batch No.' with a batch number found.",
+        "panel": "back",
+        "bbox": null
+      },
+      {
+        "rule": "1.7",
+        "error_type": "EXPIRY_MISSING",
+        "severity": "FAIL",
+        "detail": "Rule 1.7: No 'Use before' / 'Expiry' date (month and year) found.",
+        "panel": "back",
+        "bbox": null
+      }
+    ]
+  },
+  "A07": {
+    "verdict": "FAIL",
+    "product_code": "P3",
+    "product_name": "10% Niacinamide Face Serum",
+    "detected_name": "1o% Niacinamde Face Serum",
+    "findings": [
+      {
+        "rule": "2.2",
+        "error_type": "SPELLING_ERROR_PRODUCT_NAME",
+        "severity": "FAIL",
+        "detail": "Rule 2.2: Product name is misspelt: 'Niacinamde' should be 'Niacinamide' (master: '10% Niacinamide Face Serum').",
+        "panel": "front",
+        "bbox": [
+          67,
+          219,
+          500,
+          258
+        ]
+      },
+      {
+        "rule": "2.2",
+        "error_type": "SPELLING_ERROR_INGREDIENT",
+        "severity": "FAIL",
+        "detail": "Rule 2.2: Ingredient is printed as 'Niacinamde' but should be 'Niacinamide'.",
+        "panel": "back",
+        "bbox": [
+          655,
+          165,
+          1079,
+          184
+        ]
+      },
+      {
+        "rule": "2.2",
+        "error_type": "SPELLING_ERROR_HEADING",
+        "severity": "FAIL",
+        "detail": "Rule 2.2: Section heading 'DIRECTONS' is misspelt; it should read 'DIRECTIONS'.",
+        "panel": "back",
+        "bbox": [
+          658,
+          87,
+          745,
+          101
+        ]
+      }
+    ]
+  },
+  "A08": {
+    "verdict": "PASS",
+    "product_code": "P6",
+    "product_name": "Hyaluronic Moisturiser",
+    "detected_name": "Hyaluronic Moisturiser",
+    "findings": []
+  },
+  "A09": {
+    "verdict": "FAIL",
+    "product_code": "P2",
+    "product_name": "Rosemary Hair Growth Oil",
+    "detected_name": "Rosemary Hair Growth Oil",
+    "findings": [
+      {
+        "rule": "1.2",
+        "error_type": "NET_QTY_MISMATCH",
+        "severity": "FAIL",
+        "detail": "Rule 1.2: Net quantity is printed as '200 g' (back and front) but the product master says '200 ml'.",
+        "panel": "front",
+        "bbox": [
+          64,
+          857,
+          127,
+          892
+        ]
+      }
+    ]
+  },
+  "A10": {
+    "verdict": "FAIL",
+    "product_code": "P5",
+    "product_name": "Korean Rice Face Wash",
+    "detected_name": "Korean Rice Face Wash",
+    "findings": [
+      {
+        "rule": "1.8",
+        "error_type": "MANUFACTURER_MISSING",
+        "severity": "FAIL",
+        "detail": "Rule 1.8: Manufacturer name and address are missing (a 'Marketed by' line is not a manufacturer).",
+        "panel": "back",
+        "bbox": null
+      },
+      {
+        "rule": "1.9",
+        "error_type": "MFG_LICENCE_MISSING",
+        "severity": "FAIL",
+        "detail": "Rule 1.9: No manufacturing licence number found.",
+        "panel": "back",
+        "bbox": null
+      },
+      {
+        "rule": "1.10",
+        "error_type": "CUSTOMER_CARE_MISSING",
+        "severity": "FAIL",
+        "detail": "Rule 1.10: No customer care details (email or phone) found.",
+        "panel": "back",
+        "bbox": null
+      }
+    ]
+  },
+  "A11": {
+    "verdict": "FAIL",
+    "product_code": "P1",
+    "product_name": "Red Vine Face Serum",
+    "detected_name": "Red Vine Face Serum",
+    "findings": [
+      {
+        "rule": "1.4",
+        "error_type": "TAX_STATEMENT_MISSING",
+        "severity": "FAIL",
+        "detail": "Rule 1.4: 'Inclusive of all taxes' is not shown next to the MRP.",
+        "panel": "back",
+        "bbox": [
+          667,
+          333,
+          717,
+          350
+        ]
+      },
+      {
+        "rule": "2.1",
+        "error_type": "MRP_TOO_SMALL",
+        "severity": "FAIL",
+        "detail": "Rule 2.1: MRP text is smaller than the ingredient list text (text height 5px vs 10px).",
+        "panel": "back",
+        "bbox": [
+          667,
+          333,
+          717,
+          350
+        ]
+      },
+      {
+        "rule": "1.3",
+        "error_type": "MRP_UNVERIFIABLE",
+        "severity": "REVIEW",
+        "detail": "Rule 1.3: The MRP is printed so small (about 5px) that its value cannot be read automatically. A human must confirm the amount.",
+        "panel": "back",
+        "bbox": [
+          667,
+          333,
+          717,
+          350
+        ]
+      }
+    ]
+  },
+  "A12": {
+    "verdict": "PASS",
+    "product_code": "P8",
+    "product_name": "Vitamin C Day Cream",
+    "detected_name": "Vitamin C Day Cream",
+    "findings": []
+  }
+}

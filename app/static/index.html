@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pack artwork checker</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><b>Pack artwork checker</b><span>check &middot; version &middot; approve</span></div>
+  <div class="who">
+    <label for="userSelect">Signed in as</label>
+    <select id="userSelect"></select>
+    <span id="roleBadge" class="badge"></span>
+    <button id="verifyBtn" class="ghost" title="Re-computes the hash chain of every event and re-hashes every uploaded file">Verify history integrity</button>
+  </div>
+</header>
+<div id="toast" role="status"></div>
+<div id="verifyResult" class="banner" hidden></div>
+<main>
+  <aside>
+    <section class="card">
+      <h2>Upload artwork</h2>
+      <p class="hint">New artwork, or a new version of an existing one (same artwork ID). The automated check runs straight away.</p>
+      <form id="uploadForm">
+        <input type="file" id="file" accept="image/*" required>
+        <input type="text" id="artworkId" placeholder="Artwork ID (optional, e.g. A13)">
+        <div class="row">
+          <button type="submit" id="uploadBtn">Upload &amp; submit for review</button>
+          <button type="button" id="checkOnlyBtn" class="ghost">Check only</button>
+        </div>
+      </form>
+      <div id="uploadMsg" class="hint"></div>
+    </section>
+    <section class="card">
+      <h2>Artworks</h2>
+      <table id="artworkTable"><thead><tr><th>ID</th><th>Product</th><th>Latest</th><th>Waiting on</th></tr></thead><tbody></tbody></table>
+      <p id="emptyList" class="hint" hidden>Nothing uploaded yet.</p>
+    </section>
+  </aside>
+  <section id="content">
+    <div id="checkOnlyPanel" class="card" hidden></div>
+    <div id="detail" class="card" hidden></div>
+    <div id="welcome" class="card"><h2>Welcome</h2>
+      <p>Upload an artwork on the left, or pick one from the list. You'll see exactly what the automated check found and where, who the artwork is waiting on, and its full history.</p>
+      <p class="hint">The automated check only helps reviewers. An artwork becomes <b>Ready to print</b> only after all five people approve it in order: Design lead &rarr; Brand manager &rarr; Regulatory &rarr; Quality &rarr; Print vendor.</p></div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
